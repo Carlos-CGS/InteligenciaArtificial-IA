@@ -222,6 +222,7 @@ Revise a resposta, identifique possíveis erros e informe qualquer ponto que pre
 | GitHub Spark | Criação de pequenas aplicações conectadas ao GitHub | [Acessar](https://github.com/features/spark) |
 | deed.page | Publicação do HTML ou da pasta estática gerada por um agente de IA (Claude Code, Codex, Cursor) em um link público, sem criar conta | [Acessar](https://deed.page/) |
 | Imagera Code | Agente de programação com IA no terminal: lê e edita o projeto, executa comandos e testes, roda de forma não interativa (`imagera-code run`, para scripts e CI) e usa servidores MCP como ferramentas. Uma assinatura dá acesso a Claude, GPT, Gemini e centenas de outros modelos, com limites que renovam a cada 3 horas e um limite semanal. Pago, a partir de US$ 20/mês | [Acessar](https://imagera.ai/code) |
+| Taskade Genesis | Criação de aplicações hospedadas e em funcionamento a partir de um prompt, com agentes de IA e automações | [Acessar](https://www.taskade.com/create) |
 
 ### O que pedir a uma IA de programação
 
