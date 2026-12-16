@@ -507,6 +507,7 @@ Proporção:
 | ChatDOC | Perguntas e análises sobre documentos | [Acessar](https://chatdoc.com/) |
 | GetYouTubeTranscript | Transcrição de vídeos do YouTube com marcação de tempo, tradução e resumo com IA para estudar aulas e palestras | [Acessar](https://getyoutubetranscript.com/) |
 | QuestionPunk | Questionários e entrevistas por voz ou texto em que a IA faz perguntas de aprofundamento, com relatórios e tabelas cruzadas das respostas | [Acessar](https://www.questionpunk.com/) |
+| Health Vietnam | Plataforma de saúde multilíngue (15 idiomas, incluindo português) com 41 ferramentas clínicas gratuitas na web, 5 skills `SKILL.md` e servidor MCP remoto sem autenticação (`https://healthvietnam.com/mcp`) com 37 calculadoras clínicas informativas (IMC/TDEE OMS Ásia-Pacífico, eGFR CKD-EPI 2021, HbA1c ADAG) | [Acessar](https://github.com/healthvietnam/healthvietnam.com) |
 
 ### Cuidados em pesquisa
 
