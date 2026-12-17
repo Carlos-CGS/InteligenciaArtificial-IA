@@ -441,6 +441,7 @@ Proporção:
 | Luma Dream Machine | Geração de vídeo e cenas a partir de prompts | [Acessar](https://lumalabs.ai/dream-machine) |
 | HeyGen | Avatares, tradução, dublagem e vídeos de apresentação | [Acessar](https://www.heygen.com/) |
 | Synthesia | Vídeos corporativos e educacionais com avatares | [Acessar](https://www.synthesia.io/) |
+| SpokesX | Espaço de trabalho web para criação de vídeos de marketing com apresentadores de IA reutilizáveis e geração por prompts (Seedance, Veo e Nano Banana 2), espaços de marca isolados, cotação exata de créditos antes de gerar, revisão humana pré-publicação e exportação MP4 local sem vincular redes sociais (planos pagos a partir de US$ 49/mês, sem plano gratuito de geração de vídeo; inclui 6 calculadoras e checklists gratuitos sem login em spokesx.com/tools) | [Acessar](https://www.spokesx.com/) |
 | CapCut | Edição de vídeo com diversos recursos de IA | [Acessar](https://www.capcut.com/) |
 | InVideo | Criação de vídeos a partir de roteiros e prompts | [Acessar](https://invideo.io/) |
 | Descript | Edição de vídeo e áudio baseada em transcrição | [Acessar](https://www.descript.com/) |
