@@ -453,6 +453,7 @@ Proporção:
 | Kleo AI | Estúdio de IA que funciona como um chat: vídeos com Seedance 2.5, Kling 4.0 e Wan 3.0, imagens com Nano Banana Pro, narração, música e filmes narrados de até 5 minutos em 4K; mostra o preço exato em créditos antes de cada geração e também funciona dentro do Claude e do ChatGPT como servidor MCP remoto (5 créditos grátis no cadastro, onde disponível; pacotes a partir de 5 €, sem assinatura) | [Acessar](https://kleooai.com/) |
 | iArt | Criação de motion graphics a partir de prompts: ajuste o vídeo conversando e exporte para animação de logotipo, tipografia cinética e vídeos explicativos (plano gratuito para começar) | [Acessar](https://www.iart.ai/) |
 | Magic Hour | Plataforma web de criação e edição de vídeo, imagem e áudio com IA para criadores e equipes (imagem para vídeo, texto para vídeo, lip sync, troca de rosto e animação), com plano gratuito e API/SDKs para desenvolvedores | [Acessar](https://magichour.ai/) |
+| Everygen | Geração de vídeo e imagem com modelos como Seedance, Kling, Wan e Nano Banana; também funciona no Claude e no ChatGPT via servidor MCP remoto (pago) | [Acessar](https://everygen.ai/) |
 
 ### Elementos de um bom prompt de vídeo
 
