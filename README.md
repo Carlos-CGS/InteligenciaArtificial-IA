@@ -557,6 +557,7 @@ Proporção:
 | Open WebUI | Interface local para conversar com modelos e serviços compatíveis | [Acessar](https://openwebui.com/) |
 | OpenRouter | Acesso a diferentes modelos por uma API unificada | [Acessar](https://openrouter.ai/) |
 | GroqCloud | Inferência rápida para modelos compatíveis | [Acessar](https://console.groq.com/) |
+| Apidly Cloud | Servidores GPU gerenciados para IA, cobrados por segundo, com API, CLI e servidor MCP | [Acessar](https://apidly.com/) |
 
 ### Antes de executar um modelo local
 
