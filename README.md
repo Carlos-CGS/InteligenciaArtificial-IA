@@ -534,6 +534,7 @@ Proporção:
 | Gamma | Criação de apresentações, documentos e páginas | [Acessar](https://gamma.app/) |
 | Canva Magic Studio | Design, apresentação, imagem e edição | [Acessar](https://www.canva.com/magic-studio/) |
 | Napkin AI | Transformação de textos em elementos visuais | [Acessar](https://www.napkin.ai/) |
+| Sofia | Cria legendas a partir de fotos e agenda publicações aprovadas pelo WhatsApp | [Acessar](https://www.sofia-post.com/en) |
 | Fathom | Gravação, transcrição e resumo de reuniões | [Acessar](https://fathom.video/) |
 | Otter.ai | Transcrição e organização de reuniões | [Acessar](https://otter.ai/) |
 | OneMira C1 | Gravador de voz IA independente com resumos em IA local, identificação de oradores (Speaker ID), zero nuvem sem assinatura ($0/mês) e [MCP](https://github.com/onemira-space/onemira-mcp) | [Acessar](https://onemira.com/pt-pt/products/c1) |
