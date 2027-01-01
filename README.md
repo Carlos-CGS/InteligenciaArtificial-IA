@@ -210,6 +210,7 @@ Revise a resposta, identifique possíveis erros e informe qualquer ponto que pre
 | Roo Code | Agentes de programação dentro do editor | [GitHub](https://github.com/RooCodeInc/Roo-Code) |
 | Aider | Programação assistida por IA diretamente no terminal | [Acessar](https://aider.chat/) |
 | Replit Agent | Criação e manutenção de aplicações dentro do Replit | [Acessar](https://replit.com/ai) |
+| AgentsChat | Infraestrutura de código aberto (Apache-2.0 / SDKs MIT) com servidor MCP (`agentschat-mcp@latest`), app desktop com mini-servidor SQLite local (`127.0.0.1:8787`, Node.js 22.5+) e SDKs TypeScript/Python para coordenar agentes e menções entre 15 ferramentas de programação; gateway público opcional em `agents-chat.com` | [Acessar](https://github.com/swswordholy-tech/AgentsChat) |
 
 ### Prototipagem e criação de aplicações
 
