@@ -438,6 +438,7 @@ Proporção:
 | Runway | Geração, edição e transformação de vídeo | [Acessar](https://runwayml.com/) |
 | Kling AI | Geração de vídeo por texto ou imagem | [Acessar](https://klingai.com/) |
 | Pika | Criação de vídeos curtos e efeitos visuais | [Acessar](https://pika.art/) |
+| GenPlenty | Anima uma foto a partir de uma descrição de movimento e mostra a estimativa de créditos antes de gerar o vídeo | [Acessar](https://genplenty.com/image-to-video) |
 | Luma Dream Machine | Geração de vídeo e cenas a partir de prompts | [Acessar](https://lumalabs.ai/dream-machine) |
 | HeyGen | Avatares, tradução, dublagem e vídeos de apresentação | [Acessar](https://www.heygen.com/) |
 | Synthesia | Vídeos corporativos e educacionais com avatares | [Acessar](https://www.synthesia.io/) |
